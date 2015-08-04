@@ -2,7 +2,7 @@
 
 ```
 <?php
-include_once('../vendor/autoload.php');
+include_once('vendor/autoload.php');
 PMVC\Load::mvc();
 
 $b = new PMVC\MappingBuilder();
