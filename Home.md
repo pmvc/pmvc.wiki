@@ -12,9 +12,6 @@ $b->addAction('index', array(
     }   
 ));
 
-$controller = new PMVC\ActionController();
-if( $controller->setMapping($b->getMappings()) ){
-    $a = $controller->process();
-    var_dump($a);
-}
+$result = (new PMVC\ActionController())->process( $build->getMappings() );
+var_dump($result);
 ```
