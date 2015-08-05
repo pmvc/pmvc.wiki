@@ -5,8 +5,8 @@
 include_once('vendor/autoload.php');
 PMVC\Load::mvc();
 
-$b = new PMVC\MappingBuilder();
-$b->addAction('index', array(
+$build = new PMVC\MappingBuilder();
+$build->addAction('index', array(
     _FUNCTION=>function(){
         return 'Hello World!';
     }   
