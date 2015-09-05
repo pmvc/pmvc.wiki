@@ -7,3 +7,16 @@
    * _CLEAN=>null
    * _HEADER=>null
    * _LAZY_OUTPUT=>null
+
+# forward examples
+   * https://github.com/pmvc-app/hello_app/blob/master/index.php#L16
+```
+$b = new PMVC\MappingBuilder();
+${_INIT_CONFIG}[_INIT_BUILDER] = $b;
+
+$b->addForward('home', array(
+    _PATH=>'hello'
+    ,_TYPE=>'view'
+    ,_LAZY_OUTPUT=>'lazy-index'
+));
+```
