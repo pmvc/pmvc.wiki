@@ -1,3 +1,4 @@
+
 # PMVC Hello World
 
 ```
@@ -16,3 +17,5 @@ $result = (new PMVC\ActionController())->process( $build->getMappings() );
 var_dump($result);
 ```
 
+# PMVC plugin hello world
+   ＊https://github.com/pmvc/pmvc/wiki/Plugin-Hello-world
