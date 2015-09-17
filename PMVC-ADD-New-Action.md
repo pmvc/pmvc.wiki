@@ -15,3 +15,9 @@ ${_INIT_CONFIG}[_INIT_BUILDER] = $b;
             ,_SCOPE    => 'request'
             ,_CLEAN    => null
 ```
+
+# Add Default Class
+   * Purpose
+      * Share tool lib or assign action function 
+   * Share Tool
+      * You could call default class by Action \PMVC\plug(_RUN_ACTION)->xxxfunction();
