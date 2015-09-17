@@ -1,7 +1,7 @@
 # Where could find more forward parmaters?
    * https://github.com/pmvc/pmvc/blob/master/src/MappingBuilder.php#L138
 
-# forward options (key=>default value)
+# Forward options (key=>default value)
 
    * _PATH=> '&#95;DEFAULT&#95;'
    * _TYPE=> 'redirect'
@@ -15,7 +15,7 @@
    * redirect
    * action
 
-# forward examples
+# Forward examples
    * https://github.com/pmvc-app/hello_app/blob/master/index.php#L16
 ```
 $b = new PMVC\MappingBuilder();
