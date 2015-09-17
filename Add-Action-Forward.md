@@ -9,6 +9,12 @@
    * _HEADER=> null
    * _LAZY_OUTPUT=> null
 
+## Types
+   * https://github.com/pmvc/pmvc/blob/master/src/ActionForward.php#L209
+   * view
+   * redirect
+   * action
+
 # forward examples
    * https://github.com/pmvc-app/hello_app/blob/master/index.php#L16
 ```
