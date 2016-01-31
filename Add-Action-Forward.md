@@ -8,6 +8,7 @@
    * _CLEAN => null
    * _HEADER => null
    * _ACTION => null
+      * lazy actions
 
 ## Types
    * https://github.com/pmvc/pmvc/blob/master/src/ActionForward.php#L301
