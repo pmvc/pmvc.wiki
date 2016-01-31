@@ -10,7 +10,7 @@
    * _ACTION => null
 
 ## Types
-   * https://github.com/pmvc/pmvc/blob/master/src/ActionForward.php#L209
+   * https://github.com/pmvc/pmvc/blob/master/src/ActionForward.php#L301
    * view
    * redirect
    * action
