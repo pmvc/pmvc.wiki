@@ -3,11 +3,11 @@
 
 # Forward options (key=>default value)
 
-   * _PATH=> '&#95;DEFAULT&#95;'
-   * _TYPE=> 'redirect'
-   * _CLEAN=> null
-   * _HEADER=> null
-   * _LAZY_OUTPUT=> null
+   * _PATH => '&#95;DEFAULT&#95;'
+   * _TYPE => 'redirect'
+   * _CLEAN => null
+   * _HEADER => null
+   * _ACTION => null
 
 ## Types
    * https://github.com/pmvc/pmvc/blob/master/src/ActionForward.php#L209
@@ -22,8 +22,8 @@ $b = new PMVC\MappingBuilder();
 ${_INIT_CONFIG}[_INIT_BUILDER] = $b;
 
 $b->addForward('home', array(
-    _PATH=>'hello'
-    ,_TYPE=>'view'
-    ,_LAZY_OUTPUT=>'lazy-index'
+    _PATH =>'hello'
+    ,_TYPE =>'view'
+    ,_ACTION =>'lazy-index'
 ));
 ```
