@@ -11,9 +11,7 @@ ${_INIT_CONFIG}[_INIT_BUILDER] = $b;
             _FUNCTION  => null
             ,_FORM     => null
             ,_VALIDATE => true
-            ,_INPUT    => null
             ,_SCOPE    => 'request'
-            ,_CLEAN    => null
 ```
 
 # Add Default Class
