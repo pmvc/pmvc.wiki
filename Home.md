@@ -13,7 +13,8 @@ $build->addAction('index', array(
     }   
 ));
 
-$result = (new PMVC\ActionController())->process( $build->getMappings() );
+$mvc = new PMVC\ActionController();
+$result = $mvc( $build->getMappings() );
 var_dump($result);
 ```
 
