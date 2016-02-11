@@ -7,14 +7,12 @@ include_once('vendor/autoload.php');
 PMVC\Load::mvc();
 
 $build = new PMVC\MappingBuilder();
-$build->addAction('index', array(
-    _FUNCTION=>function(){
-        return 'Hello World!';
-    }   
-));
+$build->addAction('index', function(){
+    return 'Hello World!';
+});
 
 $mvc = new PMVC\ActionController();
-$result = $mvc( $build->getMappings() );
+$result = $mvc( $build );
 var_dump($result);
 ```
 
