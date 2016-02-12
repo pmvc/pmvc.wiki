@@ -4,6 +4,9 @@
    * _RUN_ACTION
    * _RUN_FORM
    * _RUN_PARENT
+### Default Action
+   * _DEFAULT_APP
+   * _DEFAULT_FORM
 
 ## View
    * _VIEW_ENGINE [html|react|json]
