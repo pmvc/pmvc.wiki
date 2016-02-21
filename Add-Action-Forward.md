@@ -5,7 +5,6 @@
 
    * _PATH => '&#95;DEFAULT&#95;'
    * _TYPE => 'redirect'
-   * _CLEAN => null
    * _HEADER => null
    * _ACTION => null
       * lazy actions
