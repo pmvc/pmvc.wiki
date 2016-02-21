@@ -17,5 +17,5 @@ ${_INIT_CONFIG}[_INIT_BUILDER] = $b;
 # Add Default Class
    * Purpose
       * Share tool lib or assign action function 
-   * Share Tool
+   * Share Library
       * You could call default class by Action \PMVC\plug(_RUN_ACTION)->xxxfunction();
