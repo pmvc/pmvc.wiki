@@ -1,2 +1,2 @@
 ## Install phpunit
-composer require phpunit/phpunit
+composer global require phpunit/phpunit
