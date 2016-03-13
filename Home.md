@@ -11,7 +11,7 @@ $build->addAction('index', function(){
     return 'Hello World!';
 });
 
-$mvc = new PMVC\ActionController();
+$mvc = PMVC\getC();
 $result = $mvc( $build );
 var_dump($result);
 ```
