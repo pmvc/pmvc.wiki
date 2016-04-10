@@ -9,9 +9,9 @@ ${_INIT_CONFIG}[_INIT_BUILDER] = $b;
    * https://github.com/pmvc/pmvc/blob/master/src/MappingBuilder.php#L102
 ```
             _FUNCTION  => null
-            ,_FORM     => null
-            ,_VALIDATE => true
-            ,_SCOPE    => 'request'
+            _FORM     => null
+            _VALIDATE => true
+            _SCOPE    => 'request'
 ```
 
 # Add Default Class
