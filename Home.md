@@ -16,7 +16,7 @@ $result = $mvc( $build );
 var_dump($result);
 ```
 
-# PMVC plugin hello world
+# Plugin hello world
 ```
 <?php
 include('vendor/autoload.php');
