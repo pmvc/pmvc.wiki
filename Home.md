@@ -4,15 +4,14 @@
 ```
 <?php
 include_once('vendor/autoload.php');
-PMVC\Load::mvc();
+\PMVC\Load::plug(['controller'=>null]);
 
-$build = new PMVC\MappingBuilder();
+$build = new \PMVC\MappingBuilder();
 $build->addAction('index', function(){
     return 'Hello World!';
 });
 
-$mvc = PMVC\getC();
-$result = $mvc( $build );
+$result = \PMVC\plug('controller')->( $build );
 var_dump($result);
 ```
 
