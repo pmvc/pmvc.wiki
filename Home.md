@@ -11,7 +11,7 @@ $build->addAction('index', function(){
     return 'Hello World!';
 });
 
-$result = \PMVC\plug('controller')->( $build );
+$result = \PMVC\plug('controller')->process( $build );
 var_dump($result);
 ```
 
