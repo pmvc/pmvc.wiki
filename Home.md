@@ -7,7 +7,7 @@ include_once('vendor/autoload.php');
 \PMVC\Load::plug(['controller'=>null]);
 
 $build = new \PMVC\MappingBuilder();
-$build->addAction('index', function(){
+$build->addAction('index', function($m, $f){
     return 'Hello World!';
 });
 
