@@ -20,6 +20,7 @@ class HelloVerify extends PMVC\ActionForm
 # Base Class
 https://github.com/pmvc-plugin/controller/blob/master/src/ActionForm.php
 ```
+namespace PMVC;
 class ActionForm extends HashMap
 {
 }
