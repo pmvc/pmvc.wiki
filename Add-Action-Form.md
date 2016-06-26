@@ -19,6 +19,11 @@ class HelloVerify extends PMVC\ActionForm
 
 # Base Class
 https://github.com/pmvc-plugin/controller/blob/master/src/ActionForm.php
+```
+class ActionForm extends HashMap
+{
+}
+```
 
 # Use with FORM and FILTER
 ```
