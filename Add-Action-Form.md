@@ -17,3 +17,14 @@ class HelloVerify extends PMVC\ActionForm
 ```
 
 # Use with FORM and FILTER
+```
+class HelloVerify extends PMVC\ActionForm 
+{
+    function validate(){
+        $form = \PMVC\plug('form');
+        $filter = \PMVC\plug('filter');
+        $form->add($filter->toEmail($this->email),1004);
+        return $form;
+    }
+}
+```
