@@ -3,6 +3,7 @@
 - [Sample form](#sample-form)
 - [Base Class](#base-class)
 - [Use with Form and Filter plugin](#use-with-form-and-filter)
+- [Add as a alias class](#add-form-by-alias-class)
 
 # Introduction
 
@@ -39,3 +40,15 @@ class HelloVerify extends PMVC\ActionForm
 }
 ```
 # Add Form By Alias Class
+   * Add a file **src/_VerifySomeThing.php**
+```
+<?php
+use PMVC\ActionForm;
+
+${_INIT_CONFIG}[_CLASS] = __NAMESPACE__.'\VerifySomeThing';
+
+class VerifySomeThing extends ActionForm
+{
+
+}
+```
