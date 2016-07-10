@@ -63,3 +63,12 @@ class VerifySomeThing extends ActionForm
     }
 }
 ```
+   * For builder
+```
+<?php
+$b = new PMVC\MappingBuilder();
+$b->addAction('tail', [ 
+    _FUNCTION=>[${_INIT_CONFIG}[_CLASS],'someAction'],
+    _FORM=>'VerifySomeThing'
+]);
+```
