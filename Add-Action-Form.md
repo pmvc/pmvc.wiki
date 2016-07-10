@@ -49,6 +49,17 @@ ${_INIT_CONFIG}[_CLASS] = __NAMESPACE__.'\VerifySomeThing';
 
 class VerifySomeThing extends ActionForm
 {
-
+    /** 
+     * Validate.
+     *
+     * @return mixed
+     */
+    public function validate()
+    {
+         $form = \PMVC\plug('form');
+         $filter = \PMVC\plug('filter');
+         $form->add($filter->toString($this->someField,['min'=>1]),0000);
+         return $form;
+    }
 }
 ```
