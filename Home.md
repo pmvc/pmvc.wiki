@@ -9,7 +9,7 @@ PMVC\plug('hello_world')->say('hello, World!');
 
 
 
-# Hello World with controller.
+# Hello world with controller.
 ```
 <?php
 include_once('vendor/autoload.php');
