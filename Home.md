@@ -1,4 +1,4 @@
-# Hello world with PlugIN.
+# 1. Hello world with PlugIN.
    * https://github.com/pmvc-plugin/hello_world
 ```
 <?php
@@ -9,7 +9,7 @@ PMVC\plug('hello_world')->say('hello, World!');
 
 
 
-# Hello world with controller.
+# 2. Hello world with controller.
 ```
 <?php
 include_once('vendor/autoload.php');
