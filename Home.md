@@ -1,4 +1,4 @@
-# 1. Hello world with PlugIN.
+# 1. Hello world with plug-in.
    * https://github.com/pmvc-plugin/hello_world
 ```
 <?php
