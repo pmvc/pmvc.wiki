@@ -1,6 +1,15 @@
+# Hello world with PlugIN.
+   * https://github.com/pmvc-plugin/hello_world
+```
+<?php
+include('vendor/autoload.php');
+PMVC\Load::plug();
+PMVC\plug('hello_world')->say('hello, World!');
+```
 
-# PMVC Hello World
 
+
+# Hello World with controller.
 ```
 <?php
 include_once('vendor/autoload.php');
@@ -15,11 +24,4 @@ $result = \PMVC\plug('controller')->process( $build );
 var_dump($result);
 ```
 
-# Plugin hello world
-```
-<?php
-include('vendor/autoload.php');
-PMVC\Load::plug();
-PMVC\plug('hello_world')->say('hello, World!');
-```
-   * https://github.com/pmvc-plugin/hello_world
+
