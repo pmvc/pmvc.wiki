@@ -7,4 +7,6 @@
    * https://github.com/pmvc/pmvc/blob/master/src/Alias.php
 
 ## Alias Type
-   * 
+
+### Alias by filename
+All filename need use lowercase
