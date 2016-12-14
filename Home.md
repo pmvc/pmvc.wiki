@@ -1,13 +1,30 @@
 # 1. Hello world with plug-in.
-   * https://github.com/pmvc-plugin/hello_world
+   * Hello world plugin
+```
+<?php
+namespace PMVC\PlugIn\hello_world;
+${_INIT_CONFIG}[_CLASS] = __NAMESPACE__.'\hello_world';
+class hello_world extends \PMVC\PlugIn
+{
+    public function init()
+    {
+        echo "I'm init\n";
+    }
+    public function say()
+    {
+        echo $this[0]."\n";
+    }
+}
+```
+   * Run Hello world plugin
 ```
 <?php
 include('vendor/autoload.php');
 PMVC\Load::plug();
 PMVC\plug('hello_world')->say('hello, World!');
 ```
-
-
+   * All hello world code
+      * https://github.com/pmvc-plugin/hello_world
 
 # 2. Hello world with controller.
 ```
