@@ -1,5 +1,5 @@
 # Where could find more forward parmaters?
-   * https://github.com/pmvc/pmvc/blob/master/src/MappingBuilder.php#L138
+   * https://github.com/pmvc-plugin/controller/blob/master/src/MappingBuilder.php#L138
 
 # Forward options (key=>default value)
 
@@ -10,7 +10,7 @@
       * lazy actions
 
 ## Types
-   * https://github.com/pmvc/pmvc/blob/master/src/ActionForward.php#L301
+   * https://github.com/pmvc-plugin/controller/blob/master/src/ActionForward.php#L301
    * view
    * redirect
    * action
