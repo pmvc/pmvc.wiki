@@ -10,7 +10,7 @@
       * lazy actions
 
 ## Types
-   * https://github.com/pmvc-plugin/controller/blob/master/src/ActionForward.php#L301
+   * https://github.com/pmvc-plugin/controller/blob/master/src/ActionForward.php#L322
    * view
    * redirect
    * action
