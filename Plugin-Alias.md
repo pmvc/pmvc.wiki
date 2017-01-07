@@ -9,4 +9,6 @@
 ## Alias Type
 
 ### Alias by filename
-All filename need use lowercase
+1. All filename need use lowercase
+2. Class need implement __invoke function
+   * http://php.net/manual/en/language.oop5.magic.php#object.invoke
