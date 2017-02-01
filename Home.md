@@ -41,6 +41,19 @@ $result = \PMVC\plug('controller')->process( $build );
 var_dump($result);
 ```
 
+# 3. Hello world with micro framework (REST)
+```
+include_once('vendor/autoload.php');
+\PMVC\Load::plug();
+
+$yo = \PMVC\plug('yo');
+$yo->get('/hello/{name}',function($m,$f) use ($yo){
+    $yo['test_name']=$f['name'];
+});
+$result = $yo->process();
+var_dump($result);
+```
+
 # Other Hello World
    * APP Hello World
       * https://github.com/pmvc-app/hello_app
