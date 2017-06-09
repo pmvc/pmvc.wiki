@@ -40,7 +40,7 @@ class HelloVerify extends PMVC\ActionForm
 }
 ```
 # Add Form By Alias Class
-   * Add a file **src/_VerifySomeThing.php**
+   * Add a file **src/_verify_some_thing.php**
 ```
 <?php
 use PMVC\ActionForm;
@@ -69,6 +69,6 @@ class VerifySomeThing extends ActionForm
 $b = new PMVC\MappingBuilder();
 $b->addAction('tail', [ 
     _FUNCTION=>[${_INIT_CONFIG}[_CLASS],'someAction'],
-    _FORM=>'VerifySomeThing'
+    _FORM=>'verify_some_thing'
 ]);
 ```
