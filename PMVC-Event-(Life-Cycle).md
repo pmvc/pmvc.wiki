@@ -1,7 +1,7 @@
 ## Event Package
 https://github.com/pmvc-plugin/dispatcher
 
-## Sample for trigger by config
+## Example for trigger by config
 ### Define handle function
 ```
 class SomeObject extends \PMVC\PlugIn
