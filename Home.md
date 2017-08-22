@@ -55,7 +55,8 @@ var_dump($result);
 ```
 
 # Other Hello World
-   * APP Hello World
-      * https://github.com/pmvc-app/hello_app
    * Create a site with react + pmvc
       * https://github.com/pmvc/react-pmvc
+   * APP Hello World
+      * https://github.com/pmvc-app/hello_app
+
