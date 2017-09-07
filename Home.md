@@ -53,10 +53,12 @@ $yo->get('/hello/{name}',function($m,$f) use ($yo){
 $result = $yo->process();
 var_dump($result);
 ```
+* https://github.com/pmvc-plugin/yo
 
 # Other Hello World
    * Create a site with react + pmvc
       * https://github.com/pmvc/react-pmvc
    * APP Hello World
       * https://github.com/pmvc-app/hello_app
-
+   * Theme Hello World (with React.js)
+      * https://github.com/pmvc-theme/hello_react
