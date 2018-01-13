@@ -10,5 +10,8 @@ composer global require phpunit/phpunit
 ## travis.yml sample
    * https://github.com/AhmedHanyFawzyZaki/twilio-ivr/blob/70b1bc3a27efe945430865b8ce307351a44d8bfe/vendor/webmozart/assert/.travis.yml
 
+## change log practice
+   * http://keepachangelog.com/en/1.0.0/
+
 ## Other php framework
    * https://github.com/laravel/laravel
