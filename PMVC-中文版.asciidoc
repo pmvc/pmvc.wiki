@@ -1,4 +1,4 @@
 
 = 中文版
 
-:toc: macro
+:toc:
