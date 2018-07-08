@@ -2,7 +2,7 @@
 :toc-placement!:
 toc::[]
 
-= 中文版
+= 設定檔 (搭配 dimension app)
 
 
 
