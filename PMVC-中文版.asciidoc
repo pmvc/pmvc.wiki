@@ -1,4 +1,8 @@
+:toc:
+:toc-placement!:
+toc::[]
 
 = 中文版
 
-:toc:
+
+
