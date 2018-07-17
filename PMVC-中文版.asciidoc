@@ -12,6 +12,23 @@ PMVC 目前定位為框架中框架。與大部分的 php framework 不同的是
 以一句話來說，在 PMVC 你可以很容易使用你任何喜歡的東西，作為一個框架中的框架不會有太多多餘的東西也沒有惱人的規則。
 
 == 完美支援 plug-in 
+所謂的 plugin 就是說你想用的時候，你隨時可以把它加進來，你不要的時候隨時可以把它移掉。就算某個 plugin 不存在也不會影響到基本功能。
+
+PMVC 支援完美的 plug function.
+```
+addPlugInFolders
+callPlugin
+unPlug
+rePlug
+initPlugIn
+plug
+```
+
+舉個例子比如說你需要 controller 的功能，你可以把它 plug 進來。
+```
+plug('controller')
+```
+而且你可以在程式執行一半直接 unPlug controller 這個 plug-in, 這在 MVC framework 是很不可思議的，但在 PMVC 的邏輯卻可以輕而易舉做到。 
 
 
 = 設定檔 (搭配 dimension app)
