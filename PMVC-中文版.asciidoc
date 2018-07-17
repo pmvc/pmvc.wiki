@@ -3,6 +3,17 @@
 toc::[]
 
 = 特色 (框架中的框架)
+PMVC 目前定位為框架中框架。與大部分的 php framework 不同的是 PMVC 核心 Package 不以不斷加強功能為目標。
+相反 PMVC 反以精簡功能為主要目標。
+
+在 PMVC 裡你找不到任何的 MVC 痕跡，沒有 controller 沒有 view 也沒有 Model。
+也找不到任何的 HTTP $_GET 和 $_POST。
+
+以一句話來說，在 PMVC 你可以很容易使用你任何喜歡的東西，作為一個框架中的框架不會有太多多餘的東西也沒有惱人的規則。
+
+== 完美支援 plug-in 
+
+
 = 設定檔 (搭配 dimension app)
 
 
