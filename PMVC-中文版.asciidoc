@@ -2,6 +2,7 @@
 :toc-placement!:
 toc::[]
 
+= 特色 (框架中的框架)
 = 設定檔 (搭配 dimension app)
 
 
