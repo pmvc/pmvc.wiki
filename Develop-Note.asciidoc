@@ -19,3 +19,5 @@ composer global require phpunit/phpunit
 
 ## Other php framework
    * https://github.com/laravel/laravel
+   * php-framework-benchmark
+      * https://github.com/kenjis/php-framework-benchmark
