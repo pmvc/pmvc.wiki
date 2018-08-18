@@ -18,6 +18,6 @@ composer global require phpunit/phpunit
    * http://keepachangelog.com/en/1.0.0/
 
 ## Other php framework
-   . https://github.com/laravel/laravel
-   . php-framework-benchmark
-   .. https://github.com/kenjis/php-framework-benchmark
+   * https://github.com/laravel/laravel
+   * php-framework-benchmark
+   ** https://github.com/kenjis/php-framework-benchmark
