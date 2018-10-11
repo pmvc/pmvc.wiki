@@ -1,4 +1,10 @@
-# 1. Hello world with plug-in.
+:toc:
+:toc-placement!:
+toc::[]
+
+= PMVC Get Start
+
+== 1. Hello world with plug-in.
    * Hello world plugin
 ```
 <?php
@@ -26,7 +32,7 @@ PMVC\plug('hello_world')->say('hello, World!');
    * All hello world code
       * https://github.com/pmvc-plugin/hello_world
 
-# 2. Hello world with controller.
+== 2. Hello world with controller.
 ```
 <?php
 include_once('vendor/autoload.php');
@@ -41,7 +47,7 @@ $result = \PMVC\plug('controller')->process( $build );
 var_dump($result);
 ```
 
-# 3. Hello world with micro framework (REST)
+== 3. Hello world with micro framework (REST)
 ```
 include_once('vendor/autoload.php');
 \PMVC\Load::plug();
@@ -55,10 +61,10 @@ var_dump($result);
 ```
 * https://github.com/pmvc-plugin/yo
 
-# Other Hello World
-   * Create a site with react + pmvc
-      * https://github.com/pmvc/react-pmvc
-   * APP Hello World
-      * https://github.com/pmvc-app/hello_app
-   * Theme Hello World (with React.js)
-      * https://github.com/pmvc-theme/hello_react
+== Other Hello World
+* Create a site with react + pmvc
+** https://github.com/pmvc/react-pmvc
+* APP Hello World
+** https://github.com/pmvc-app/hello_app
+* Theme Hello World (with React.js)
+** https://github.com/pmvc-theme/hello_react
