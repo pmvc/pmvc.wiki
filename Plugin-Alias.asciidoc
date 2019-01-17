@@ -21,8 +21,12 @@ toc::[]
 ```
 use PMVC\PlugIn;
 
-class parentPlugin extends PlugIn {
+class parentPlugIn extends PlugIn {
 
 }
 
+class childPlugIn extends parentPlugIn
+{
+
+}
 ```
