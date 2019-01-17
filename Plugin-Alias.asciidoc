@@ -19,5 +19,10 @@ toc::[]
 
 == How to extends Alias (or Plugin)
 ```
+use PMVC\PlugIn;
+
+class parentPlugin extends PlugIn {
+
+}
 
 ```
