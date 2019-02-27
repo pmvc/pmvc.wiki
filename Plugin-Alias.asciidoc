@@ -24,7 +24,7 @@ use PMVC\PlugIn;
 class parentPlugIn extends PlugIn {
   public function init()
   {
-    $this->parentAlias = \PMVC\plug('baba_db');
+    $this->parentAlias = \PMVC\plug('parentPlugIn');
   }
 }
 
