@@ -29,8 +29,8 @@ include('vendor/autoload.php');
 PMVC\Load::plug();
 PMVC\plug('hello_world')->say('hello, World!');
 ```
-   * All hello world code
-      * https://github.com/pmvc-plugin/hello_world
+   * Whole codes (this hello world plugin demo)
+      ** https://github.com/pmvc-plugin/hello_world
 
 == 2. Hello world with controller.
 ```
