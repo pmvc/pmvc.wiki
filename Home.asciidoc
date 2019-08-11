@@ -4,7 +4,13 @@ toc::[]
 
 = PMVC Get Start
 
-== 1. Hello world with plug-in.
+== 1. Simple to use pmvc util
+```
+include_once('vendor/autoload.php');
+\PMVC\Load::plug();
+```
+
+== 2. Hello world with plug-in.
    * Hello world plugin
 ```
 <?php
@@ -32,7 +38,7 @@ PMVC\plug('hello_world')->say('hello, World!');
    * Whole codes (this hello world plugin demo)
       ** https://github.com/pmvc-plugin/hello_world
 
-== 2. Hello world with controller.
+== 3. Hello world with controller.
 ```
 <?php
 include_once('vendor/autoload.php');
@@ -47,7 +53,7 @@ $result = \PMVC\plug('controller')->process( $build );
 var_dump($result);
 ```
 
-== 3. Hello world with micro framework (REST)
+== 4. Hello world with micro framework (REST)
 * https://github.com/pmvc-plugin/yo
 
 ```
@@ -62,8 +68,7 @@ $result = $yo->process();
 var_dump($result);
 ```
 
-
-== Other Hello World
+== 5. Other Hello World
 * Create a site with react + pmvc
 ** https://github.com/pmvc/react-pmvc
 * APP Hello World
