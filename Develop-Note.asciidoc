@@ -1,13 +1,16 @@
+
 :toc:
 :toc-placement!:
 toc::[]
 
 == __construct()
    * https://www.php.net/manual/en/language.oop5.decon.php
-[source, text, options="wrap"]
-```
-Unlike other methods, __construct() is exempt from the usual signature compatibility rules when being extended.
-```
+
+[source:break-word, text]
+....
+Unlike other methods, 
+__construct() is exempt from the usual signature compatibility rules when being extended.
+....
 
 == What is overloading?
  * http://php.net/manual/en/language.oop5.overloading.php.
