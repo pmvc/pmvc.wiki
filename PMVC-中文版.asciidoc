@@ -28,7 +28,7 @@ plug
 ```
 plug('controller')
 ```
-而且你可以在程式執行一半直接 unPlug controller 這個 plug-in, 這在 MVC framework 是很不可思議的，但在 PMVC 的邏輯卻可以輕而易舉做到。 
+而且你可以在程式執行一半直接 unPlug controller 這個 plug-in, 這在 MVC framework 是很不可思議的(直接把 MVC 的 C 拿掉)，但在 PMVC 的邏輯卻可以輕而易舉做到。 
 
 
 = 設定檔 (搭配 dimension app)
