@@ -63,7 +63,7 @@ class VerifySomeThing extends ActionForm
     }
 }
 ```
-   * For builder
+   * For builder (Inside Action)
 ```
 <?php
 $b = new PMVC\MappingBuilder();
