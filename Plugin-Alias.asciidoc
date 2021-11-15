@@ -7,7 +7,7 @@ toc::[]
 1. Avoid large file.
 1. Another way to achieve multi extends.
 
-== Smart Alias
+== Alias Code
    * https://github.com/pmvc/pmvc/blob/master/src/Alias.php
 
 == Alias Type
@@ -16,10 +16,17 @@ toc::[]
 1. All filename need use lowercase
 2. Class need implement __invoke function
    * http://php.net/manual/en/language.oop5.magic.php#object.invoke
+
 === Alias with default behavior
 ```
 $this->setDefaultAlias(new Your_Class());
 ```
+
+==== Alias with namespace example
+* https://github.com/pmvc-plugin/cli/blob/5eb4a39a62c9c2ada6626d24e31475999baa2afe/cli.php#L59
+* https://github.com/pmvc/pmvc/blob/master/src/NamespaceAdapter.php
+
+
 
 == How to extends Alias (or Plugin)
 ```
