@@ -22,7 +22,7 @@ toc::[]
 $this->setDefaultAlias(new Your_Class());
 ```
 
-==== Alias with namespace example
+=== Alias with namespace example
 * https://github.com/pmvc-plugin/cli/blob/5eb4a39a62c9c2ada6626d24e31475999baa2afe/cli.php#L59
 * https://github.com/pmvc/pmvc/blob/master/src/NamespaceAdapter.php
 
